@@ -1,0 +1,7 @@
+.vscode/
+
+output/
+__pycache__/
+
+*.exe
+*.pyi

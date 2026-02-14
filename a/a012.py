@@ -1,0 +1,1 @@
+print("EVEN" if int(input()) & 1 == 0 else "ODD")

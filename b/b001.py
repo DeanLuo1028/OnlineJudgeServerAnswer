@@ -1,0 +1,1 @@
+for n in list(map(int, input().split()))[1:][::-1]: print(n, end=' ')

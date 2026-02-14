@@ -1,0 +1,1 @@
+print("YES" if 75 <= int(input()) <= 95 else "NO")
